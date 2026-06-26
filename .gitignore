@@ -45,10 +45,9 @@ app.*.map.json
 /android/app/release
 
 # Firebase config (contains API keys — regenerate via flutterfire configure)
-# Uncomment the lines below if you do NOT want to share your Firebase keys:
-# lib/firebase_options.dart
-# android/app/google-services.json
-# ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
 
 # Duplicate project folder
 smart_expense_tracker_fresh/
